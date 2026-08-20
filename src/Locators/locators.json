@@ -1,0 +1,33 @@
+
+
+{
+  "login": {
+    "username": "//*[@placeholder='Username']",
+    "password": "//*[@name='password']",
+    "loginBtn": "//*[@type='submit']",
+    "dashboard": "//h6[text()='Dashboard']",
+    "invalidCredentials": "//*[text()='Invalid credentials']"
+  },
+
+ "systemUser": {
+   "adminModule":     "//a[contains(@class,'oxd-main-menu-item') and .//span[normalize-space()='Admin']]",
+   "username":        "(//*[@class='oxd-input oxd-input--active'])[2]",
+   "userRole":        "(//*[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[1]",
+   "userRoleOption":  "(//*[text()='Admin'])[3]",
+   "status":          "(//*[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[2]",
+   "statusOption":    "//div[@role='option']//span[text()='Enabled']",
+   "searchBtn":       "//*[text()=' Search ']",
+   "searchResult":    "//*[text()='(1) Record Found']"
+
+},
+  "searchEmployee": {
+   "pimModule":      "(//*[@class='oxd-text oxd-text--span oxd-main-menu-item--name'])[2]",
+   "nameInputField": "(//input[contains(@placeholder, 'Type for hints')])[1]",
+   "dropdownOption": "//div[@class='oxd-autocomplete-dropdown']//div[contains(@class, 'oxd-autocomplete-option')]",
+   "employeeId":     "(//*[@class='oxd-input oxd-input--active'])[2]",
+   "searchEmp":      "//*[text()=' Search ']",
+   "SearchEmpResult": "//span[normalize-space()='(1) Record Found']"
+  }
+
+
+}

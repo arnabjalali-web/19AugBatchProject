@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","13414","Search system user by valid data","","2026-08-19","broken","2026-08-19","","","",""
+"","19087","Login with invalid credentials using an invalid username","","2026-08-17","passed","2026-08-17","","","",""
+"","28543","Search employee with valid data","","2026-08-20","failed","2026-08-20","","","",""
+"","7977","Login with valid credentials","","2026-08-17","passed","2026-08-17","","","",""

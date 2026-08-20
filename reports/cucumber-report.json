@@ -1,0 +1,149 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "search-employee;search-employee-with-valid-data",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Search employee with valid data",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1288042208
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6740409375
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user navigate to url",
+            "match": {
+              "location": "src/stepDefinitions/loginSteps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 816153416
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enter username as \"Admin\"",
+            "match": {
+              "location": "src/stepDefinitions/loginSteps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 37185166
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "user enter password as \"admin123\"",
+            "match": {
+              "location": "src/stepDefinitions/loginSteps.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 23057375
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user click on  login button",
+            "match": {
+              "location": "src/stepDefinitions/loginSteps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4413785416
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user click on \"PIM\" from the left navigation menu",
+            "match": {
+              "location": "src/stepDefinitions/searchEmployee.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 828817832
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user enter the employee name as \"Ranga  Akunuri\"",
+            "match": {
+              "location": "src/stepDefinitions/searchEmployee.ts:12"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6754166
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "user enters employee Id \"0227\"",
+            "match": {
+              "location": "src/stepDefinitions/searchEmployee.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 20633166
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user click on employee search button",
+            "match": {
+              "location": "src/stepDefinitions/searchEmployee.ts:20"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 120850875
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "search-employee",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Search Employee",
+    "tags": [],
+    "uri": "src/features/searchEmployee.feature"
+  }
+]
